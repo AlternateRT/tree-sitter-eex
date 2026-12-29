@@ -1,14 +1,13 @@
 {
-  "name": "tree-sitter-heex",
-  "version": "0.9.0",
-  "description": "Tree-sitter grammar for HEEx files",
+  "name": "tree-sitter-eex",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for EEx files",
   "main": "bindings/node",
   "keywords": [
     "elixir",
-    "heex",
+    "eex",
     "lexer",
     "parser",
-    "phoenix",
     "tree-sitter"
   ],
   "scripts": {

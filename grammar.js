@@ -1,5 +1,5 @@
 module.exports = grammar({
-  name: "heex",
+  name: "eex",
 
   rules: {
     fragment: ($) => repeat($._node),

@@ -1,8 +1,8 @@
-# Tree-sitter HEEx
+# Tree-sitter EEx
 
-[Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammar and parser for [HEEx](https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html#sigil_H/2), the HTML-aware and component-friendly extension of EEx for [Phoenix](https://www.phoenixframework.org/).
+[Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammar and parser for [EEx](https://eex.hexdocs.pm/EEx.html) (Embedded Elixir).
 
-For EEx support, see [tree-sitter-eex](https://github.com/connorlay/tree-sitter-eex). For Surface support, see [tree-sitter-surface](https://github.com/connorlay/tree-sitter-surface).
+For HEEx support, see [tree-sitter-heex](https://github.com/phoenixframework/tree-sitter-heex).
 
 ## Installation
 
@@ -16,12 +16,12 @@ See [Creating Parsers](https://tree-sitter.github.io/tree-sitter/creating-parser
 ### Usage
 1. Clone this repository:
 ```sh
-git clone https://github.com/phoenixframework/tree-sitter-heex.git
+git clone https://github.com/AlternateRT/tree-sitter-eex.git
 ```
 
 2. (Optional) Install NodeJS via mise:
 ```sh
-cd tree-sitter-heex
+cd tree-sitter-eex
 mise install
 ```
 

@@ -2,16 +2,16 @@
 import PackageDescription
 
 let package = Package(
-    name: "TreeSitterHeex",
+    name: "TreeSitterEex",
     products: [
-        .library(name: "TreeSitterHeex", targets: ["TreeSitterHeex"]),
+        .library(name: "TreeSitterEex", targets: ["TreeSitterEex"]),
     ],
     dependencies: [
         .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter", from: "0.8.0"),
     ],
     targets: [
         .target(
-            name: "TreeSitterHeex",
+            name: "TreeSitterEex",
             dependencies: [],
             path: ".",
             sources: [
@@ -25,12 +25,12 @@ let package = Package(
             cSettings: [.headerSearchPath("src")]
         ),
         .testTarget(
-            name: "TreeSitterHeexTests",
+            name: "TreeSitterEexTests",
             dependencies: [
                 "SwiftTreeSitter",
-                "TreeSitterHeex",
+                "TreeSitterEex",
             ],
-            path: "bindings/swift/TreeSitterHeexTests"
+            path: "bindings/swift/TreeSitterEexTests"
         )
     ],
     cLanguageStandard: .c11

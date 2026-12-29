@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 3.13)
 
-project(tree-sitter-heex
-        VERSION "0.9.0"
-        DESCRIPTION "Tree-sitter grammar for HEEx files"
-        HOMEPAGE_URL "https://github.com/phoenixframework/tree-sitter-heex"
+project(tree-sitter-eex
+        VERSION "0.1.0"
+        DESCRIPTION "Tree-sitter grammar for EEx files"
+        HOMEPAGE_URL "https://github.com/AlternateRT/tree-sitter-eex"
         LANGUAGES C)
 
 option(BUILD_SHARED_LIBS "Build using shared libraries" ON)
@@ -24,33 +24,33 @@ add_custom_command(OUTPUT "${CMAKE_CURRENT_SOURCE_DIR}/src/parser.c"
                    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
                    COMMENT "Generating parser.c")
 
-add_library(tree-sitter-heex src/parser.c)
+add_library(tree-sitter-eex src/parser.c)
 if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/src/scanner.c)
-  target_sources(tree-sitter-heex PRIVATE src/scanner.c)
+  target_sources(tree-sitter-eex PRIVATE src/scanner.c)
 endif()
-target_include_directories(tree-sitter-heex PRIVATE src)
+target_include_directories(tree-sitter-eex PRIVATE src)
 
-target_compile_definitions(tree-sitter-heex PRIVATE
+target_compile_definitions(tree-sitter-eex PRIVATE
                            $<$<BOOL:${TREE_SITTER_REUSE_ALLOCATOR}>:TREE_SITTER_REUSE_ALLOCATOR>
                            $<$<CONFIG:Debug>:TREE_SITTER_DEBUG>)
 
-set_target_properties(tree-sitter-heex
+set_target_properties(tree-sitter-eex
                       PROPERTIES
                       C_STANDARD 11
                       POSITION_INDEPENDENT_CODE ON
                       SOVERSION "${TREE_SITTER_ABI_VERSION}.${PROJECT_VERSION_MAJOR}"
                       DEFINE_SYMBOL "")
 
-configure_file(bindings/c/tree-sitter-heex.pc.in
-               "${CMAKE_CURRENT_BINARY_DIR}/tree-sitter-heex.pc" @ONLY)
+configure_file(bindings/c/tree-sitter-eex.pc.in
+               "${CMAKE_CURRENT_BINARY_DIR}/tree-sitter-eex.pc" @ONLY)
 
 include(GNUInstallDirs)
 
-install(FILES bindings/c/tree-sitter-heex.h
+install(FILES bindings/c/tree-sitter-eex.h
         DESTINATION "${CMAKE_INSTALL_INCLUDEDIR}/tree_sitter")
-install(FILES "${CMAKE_CURRENT_BINARY_DIR}/tree-sitter-heex.pc"
+install(FILES "${CMAKE_CURRENT_BINARY_DIR}/tree-sitter-eex.pc"
         DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/pkgconfig")
-install(TARGETS tree-sitter-heex
+install(TARGETS tree-sitter-eex
         LIBRARY DESTINATION "${CMAKE_INSTALL_LIBDIR}")
 
 add_custom_target(ts-test "${TREE_SITTER_CLI}" test

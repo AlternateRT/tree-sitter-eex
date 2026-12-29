@@ -2,9 +2,9 @@ ifeq ($(OS),Windows_NT)
 $(error Windows is not supported)
 endif
 
-LANGUAGE_NAME := tree-sitter-heex
-HOMEPAGE_URL := https://github.com/phoenixframework/tree-sitter-heex
-VERSION := 0.9.0
+LANGUAGE_NAME := tree-sitter-eex
+HOMEPAGE_URL := https://github.com/AlternateRT/tree-sitter-eex
+VERSION := 0.1.0
 
 # repository
 SRC_DIR := src
