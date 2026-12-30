@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <%= csrf_meta_tag() %>
-    <%# <- keyword %>
-    <%#                 ^ keyword %>
     <link phx-track-static rel="stylesheet" src={ Routes.static_path(@conn, "/css/app.css") } />
   </head>
   <body>
