@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-eex",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tree-sitter grammar for EEx files",
   "main": "bindings/node",
   "keywords": [
