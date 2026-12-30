@@ -10,7 +10,7 @@
     "fields": {},
     "children": {
       "multiple": false,
-      "required": true,
+      "required": false,
       "types": [
         {
           "type": "ending_expression_value",
@@ -63,6 +63,11 @@
   },
   {
     "type": "partial_expression_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "text",
     "named": true,
     "fields": {}
   },
@@ -125,9 +130,5 @@
   {
     "type": "rescue",
     "named": false
-  },
-  {
-    "type": "text",
-    "named": true
   }
 ]
