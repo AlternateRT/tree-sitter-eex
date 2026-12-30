@@ -11,10 +11,12 @@ module.exports = grammar({
         choice("<%", "<%=", "<%%", "<%%="),
         prec.left(
           seq(
-            choice(
-              $.partial_expression_value,
-              $.ending_expression_value,
-              $.expression_value
+            optional(
+              choice(
+                $.partial_expression_value,
+                $.ending_expression_value,
+                $.expression_value
+              )
             ),
             "%>"
           )
@@ -41,6 +43,6 @@ module.exports = grammar({
 
     _code: ($) => /[^%\s]+|[%\s]/,
 
-    text: ($) => /[^<>{}&\s]([^<>{}&]*[^<>{}&\s])?/,
+    text: ($) => prec.right(repeat1(/[^<]+|</)),
   },
 });
