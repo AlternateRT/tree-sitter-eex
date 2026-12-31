@@ -11,9 +11,9 @@
     "tree-sitter"
   ],
   "scripts": {
-    "test": "npx tree-sitter generate && npx tree-sitter test",
-    "update_test": "npx tree-sitter generate && npx tree-sitter test -u",
-    "playground": "npx tree-sitter build --wasm && npx tree-sitter playground",
+    "test": "tree-sitter generate && tree-sitter test",
+    "update_test": "tree-sitter generate && tree-sitter test -u",
+    "playground": "tree-sitter build --wasm && tree-sitter playground",
     "format": "prettier --trailing-comma es5 --write grammar.js",
     "check_format": "prettier --trailing-comma es5 --check grammar.js",
     "install": "node-gyp-build"
